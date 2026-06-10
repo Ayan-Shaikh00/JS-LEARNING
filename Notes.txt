@@ -1,0 +1,6 @@
+//4 Pillars Of DOM:
+
+//1.Selection of an Element.
+//2.Changing HTML
+//3.Chaning CSS
+//4.Event Listener
